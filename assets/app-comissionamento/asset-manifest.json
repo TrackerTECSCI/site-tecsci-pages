@@ -1,0 +1,106 @@
+{
+  "collection": "app-comissionamento",
+  "version": 2,
+  "generatedAt": "2026-07-27",
+  "video": {
+    "src": "/assets/app-comissionamento/video/app-iphone-demo.mp4",
+    "poster": "/assets/app-comissionamento/video/app-iphone-demo-poster.png",
+    "metadata": "/assets/app-comissionamento/video/app-iphone-demo.metadata.json",
+    "width": 1080,
+    "height": 1350,
+    "durationSeconds": 16,
+    "fps": 30,
+    "codec": "H.264",
+    "audio": false,
+    "loopSafe": true,
+    "renderer": "scripts/render-app-showcase.mjs",
+    "command": "npm run media:app"
+  },
+  "images": [
+    {
+      "src": "/assets/app-comissionamento/images/app-iphone-stack.png",
+      "width": 2400,
+      "height": 1800,
+      "transparent": true,
+      "role": "app-hero-wide"
+    },
+    {
+      "src": "/assets/app-comissionamento/images/app-iphone-home.png",
+      "width": 853,
+      "height": 1844,
+      "transparent": true,
+      "role": "app-home"
+    },
+    {
+      "src": "/assets/app-comissionamento/images/app-iphone-local-control.png",
+      "width": 853,
+      "height": 1844,
+      "transparent": true,
+      "role": "app-local-control"
+    },
+    {
+      "src": "/assets/app-comissionamento/images/app-iphone-commissioning.png",
+      "width": 853,
+      "height": 1844,
+      "transparent": true,
+      "role": "app-commissioning"
+    },
+    {
+      "src": "/assets/app-comissionamento/images/app-iphone-firmware-update.png",
+      "width": 853,
+      "height": 1844,
+      "transparent": true,
+      "role": "app-firmware-update"
+    },
+    {
+      "src": "/assets/app-comissionamento/images/app-iphone-terminal.png",
+      "width": 853,
+      "height": 1844,
+      "transparent": true,
+      "role": "app-terminal"
+    },
+    {
+      "src": "/assets/app-comissionamento/images/tcu-product.png",
+      "width": 3200,
+      "height": 2200,
+      "transparent": true,
+      "role": "tcu-product"
+    },
+    {
+      "src": "/assets/app-comissionamento/images/automation-panel-product.png",
+      "width": 2200,
+      "height": 3200,
+      "transparent": true,
+      "role": "automation-panel-product"
+    },
+    {
+      "src": "/assets/app-comissionamento/images/monitoring-operations-room.png",
+      "width": 2496,
+      "height": 1398,
+      "transparent": true,
+      "role": "monitoring-system"
+    },
+    {
+      "src": "/assets/app-comissionamento/images/tcu-in-field.png",
+      "width": 2400,
+      "height": 1600,
+      "transparent": false,
+      "role": "tcu-field"
+    },
+    {
+      "src": "/assets/app-comissionamento/images/tcu-in-field-refined.webp",
+      "width": 1448,
+      "height": 1086,
+      "transparent": false,
+      "role": "tcu-field-refined"
+    }
+  ],
+  "provenance": {
+    "appScreens": "Flutter build from C:\\dev\\FIRMWARE\\app-comissionamento",
+    "hardwareReferences": "feature/modern-commercial-site assets",
+    "monitoringReference": "origin/main public/uploads/Sistema",
+    "deviceFrameStillImages": "Original neutral frame generated with OpenAI image generation and composited with real app screens",
+    "showcaseVideoFrame": "Deterministic SVG composition rendered by scripts/render-app-showcase.mjs",
+    "functionalVisualizations": "Remote fleet and telemetry chapters are code-rendered from capabilities implemented in the Flutter application; captured screens remain unmodified"
+  }
+}
