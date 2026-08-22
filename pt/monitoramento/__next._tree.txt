@@ -3,4 +3,4 @@
 :HL["/site-tecsci-pages/_next/static/media/99e609270109b47d-s.p.40sczeszzbjw1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/site-tecsci-pages/_next/static/chunks/0t50ima7sbqvo.css","style"]
 :HL["/site-tecsci-pages/_next/static/chunks/0q8pw2bd8b31m.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":0,"slots":{"children":{"name":"locale","param":{"type":"d","key":"pt","siblings":null},"prefetchHints":16,"slots":{"children":{"name":"monitoramento","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"7PaVA2mEi00dtUb3-i3iT"}
+0:{"tree":{"name":"","param":null,"prefetchHints":0,"slots":{"children":{"name":"locale","param":{"type":"d","key":"pt","siblings":null},"prefetchHints":16,"slots":{"children":{"name":"monitoramento","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"ukiPZ-cHVpJiGvOA2lLR3"}
