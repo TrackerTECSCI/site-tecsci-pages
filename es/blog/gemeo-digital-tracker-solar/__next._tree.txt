@@ -1,6 +1,8 @@
+:HL["/site-tecsci-pages/_next/static/media/26d4368bf94c0ec4-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/site-tecsci-pages/_next/static/media/cdec7fa3927eb560-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/site-tecsci-pages/_next/static/css/1e8244cb9b7740f9.css","style"]
-:HL["/site-tecsci-pages/_next/static/css/b7998b83ad2951de.css","style"]
+:HL["/site-tecsci-pages/_next/static/css/efe439a21cc998d7.css","style"]
 :HL["/site-tecsci-pages/_next/static/css/4093cace070af9f1.css","style"]
 :HL["/site-tecsci-pages/_next/static/css/7dd78b191728cb3d.css","style"]
 :HL["/site-tecsci-pages/_next/static/css/f9d4ce5ab0a278f9.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":0,"slots":{"children":{"name":"locale","param":{"type":"d","key":"es","siblings":null},"prefetchHints":16,"slots":{"children":{"name":"blog","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"gemeo-digital-tracker-solar","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"iSTPrbRnHJ0-KpLAJH3x4"}
+0:{"tree":{"name":"","param":null,"prefetchHints":0,"slots":{"children":{"name":"locale","param":{"type":"d","key":"es","siblings":null},"prefetchHints":16,"slots":{"children":{"name":"blog","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"gemeo-digital-tracker-solar","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"umvbnLUb6FQUKkQ0UlfS_"}
