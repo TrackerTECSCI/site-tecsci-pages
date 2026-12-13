@@ -34,12 +34,21 @@ La empresa brasileña TECSCI desarrolla controladores para seguidores solares, u
 - [Tracker solar](https://tecsci.com.br/pt/blog/tracker-solar) — funcionamento do seguidor solar e de suas fileiras.
 - [Backtracking](https://tecsci.com.br/pt/blog/backtracking) — ajuste de ângulo para reduzir o sombreamento entre fileiras.
 - [TCU e NCU](https://tecsci.com.br/pt/blog/tcu-ncu) — funções dos controladores de campo e da unidade de rede.
-- [TrackBoost e inteligência artificial](https://tecsci.com.br/pt/blog/trackboost-inteligencia-artificial) — decisão de ângulo em condições de luz difusa.
+- [TrackBoost e inteligência artificial](https://tecsci.com.br/pt/blog/trackboost-inteligencia-artificial) — ganho de geração, luz difusa e partidas do motor.
 - [SCADA solar](https://tecsci.com.br/pt/blog/scada-solar) — supervisão e controle da operação.
 - [Automação elétrica](https://tecsci.com.br/pt/blog/automacao-eletrica) — painéis, telemetria e integração.
 
 - [Software de monitoramento solar](https://tecsci.com.br/pt/blog/monitoramento-usinas-solares) — comparação de plataformas, cobertura dos dados e integração com equipamentos existentes.
 - [Orçamento de painel de automação](https://tecsci.com.br/pt/blog/orcamento-painel-automacao) — escopo, integração ao SCADA e comissionamento.
+
+## [Notícias e análises do setor elétrico](https://tecsci.com.br/pt/blog#noticias)
+
+- [PDE 2036](https://tecsci.com.br/pt/blog/pde-2036-energia-solar) — expansão da geração solar centralizada e comparação entre plantas.
+- [Leilão de baterias](https://tecsci.com.br/pt/blog/leilao-baterias-bess) — sinais de um BESS no SCADA.
+- [Picos de demanda](https://tecsci.com.br/pt/blog/pico-demanda-geracao-solar) — curva de geração dos trackers em diferentes horários.
+- [Clipping solar](https://tecsci.com.br/pt/blog/clipping-inversor-solar) — carregamento do inversor e relação CC/CA.
+- [Curtailment](https://tecsci.com.br/pt/blog/curtailment-solar) — identificação de cortes de geração com dados do ONS.
+- [Gêmeo digital](https://tecsci.com.br/pt/blog/gemeo-digital-tracker-solar) — diagnóstico de posição de um tracker.
 
 Outros idiomas disponíveis em [English](https://tecsci.com.br/en/blog) e [Español](https://tecsci.com.br/es/blog).
 
@@ -56,7 +65,7 @@ Outros idiomas disponíveis em [English](https://tecsci.com.br/en/blog) e [Espa�
 - Atualização de firmware over-the-air (FUOTA) por LoRaWAN multicast, com dual-bank para reverter em caso de falha.
 - O NCU Web é um SCADA local incluído no pacote Tracker e acessível por qualquer dispositivo na rede da NCU, sem depender de internet.
 - O aplicativo de campo permite comissionar a TCU e conferir seu estado.
-- O TrackBoost avalia a luz disponível para decidir quando ajustar o ângulo em dias nublados. O efeito sobre a geração precisa ser medido em cada usina.
+- O TrackBoost usa IA para aproveitar a luz difusa e evitar partidas desnecessárias do motor. A TECSCI informa ganho médio anual de geração de 1,74% e pico de 13,68% em um dia de alta nebulosidade em relação ao rastreamento astronômico. A simulação de partidas por fileira está em https://tecsci.com.br/pt/tracker#trackboost.
 
 ### Sistema de monitoramento (plataforma cloud)
 

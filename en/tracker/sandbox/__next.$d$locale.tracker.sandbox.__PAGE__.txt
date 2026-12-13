@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[1339,["6754","static/chunks/6754-a5ebb6a60215303a.js","2707","static/chunks/2707-fdc81351f7034b08.js","1339","static/chunks/1339-2fdc53174c280a87.js","3666","static/chunks/app/%5Blocale%5D/tracker/sandbox/page-3d0a3786ed69d2b7.js"],"TrackerTwin"]
+2:I[9988,["1440","static/chunks/1440-c11f88c9a7e5ef38.js","2707","static/chunks/2707-318b892511b52337.js","9988","static/chunks/9988-9d7f2df339ed0d8a.js","3666","static/chunks/app/%5Blocale%5D/tracker/sandbox/page-d6d247c3b376c2d5.js"],"TrackerTwin"]
 3:I[887,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-:HL["/site-tecsci-pages/_next/static/css/c416a82014139236.css","style"]
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"locale":"en","variant":"full"}],[["$","link","0",{"rel":"stylesheet","href":"/site-tecsci-pages/_next/static/css/c416a82014139236.css","precedence":"next"}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"5oeCvRDz9TQsklShb-eUb"}
+:HL["/site-tecsci-pages/_next/static/css/7dd78b191728cb3d.css","style"]
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"locale":"en","variant":"full"}],[["$","link","0",{"rel":"stylesheet","href":"/site-tecsci-pages/_next/static/css/7dd78b191728cb3d.css","precedence":"next"}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"iSTPrbRnHJ0-KpLAJH3x4"}
 5:null
