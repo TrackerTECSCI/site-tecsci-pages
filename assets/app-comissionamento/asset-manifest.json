@@ -1,20 +1,19 @@
 {
   "collection": "app-comissionamento",
-  "version": 2,
-  "generatedAt": "2026-07-27",
+  "version": 4,
+  "generatedAt": "2026-11-14",
   "video": {
-    "src": "/assets/app-comissionamento/video/app-iphone-demo.mp4",
-    "poster": "/assets/app-comissionamento/video/app-iphone-demo-poster.png",
-    "metadata": "/assets/app-comissionamento/video/app-iphone-demo.metadata.json",
-    "width": 1080,
-    "height": 1350,
-    "durationSeconds": 16,
+    "src": "/assets/app-comissionamento/video/app-flow.mp4",
+    "poster": "/assets/app-comissionamento/video/app-flow-poster.jpg",
+    "width": 786,
+    "height": 1804,
+    "durationSeconds": 31,
     "fps": 30,
     "codec": "H.264",
     "audio": false,
     "loopSafe": true,
-    "renderer": "scripts/render-app-showcase.mjs",
-    "command": "npm run media:app"
+    "capture": "scripts/app-showcase/capture.mjs",
+    "steps": "scripts/app-showcase/steps-app-video.json"
   },
   "images": [
     {
@@ -99,8 +98,6 @@
     "appScreens": "Flutter build from C:\\dev\\FIRMWARE\\app-comissionamento",
     "hardwareReferences": "feature/modern-commercial-site assets",
     "monitoringReference": "origin/main public/uploads/Sistema",
-    "deviceFrameStillImages": "Original neutral frame generated with OpenAI image generation and composited with real app screens",
-    "showcaseVideoFrame": "Deterministic SVG composition rendered by scripts/render-app-showcase.mjs",
-    "functionalVisualizations": "Remote fleet and telemetry chapters are code-rendered from capabilities implemented in the Flutter application; captured screens remain unmodified"
+    "deviceFrameStillImages": "Original neutral frame generated with OpenAI image generation and composited with real app screens"
   }
 }

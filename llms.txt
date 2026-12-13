@@ -1,0 +1,95 @@
+# TECSCI
+
+> Empresa brasileira de engenharia que desenvolve o sistema de controle de trackers solares, painéis de automação elétrica e uma plataforma de monitoramento em nuvem para usinas fotovoltaicas.
+
+A TECSCI projeta, fabrica e integra hardware e software próprios. O sistema de controle de trackers inclui TCU, NCU, SCADA local, aplicativo de campo e TrackBoost IA. Os painéis de automação e o monitoramento em nuvem podem ser contratados separadamente.
+
+TECSCI builds solar tracker controllers, a field app, local SCADA, electrical automation panels and a cloud monitoring platform for solar plants.
+
+La empresa brasileña TECSCI desarrolla controladores para seguidores solares, una app de campo, SCADA local, paneles de automatización y monitoreo de plantas fotovoltaicas en la nube.
+
+## Diferenças entre o SCADA local e o monitoramento em nuvem
+
+| | NCU Web | Monitoramento de Usinas |
+| --- | --- | --- |
+| O que é | SCADA local da frota de trackers | Plataforma cloud de gestão do portfólio |
+| Como é contratado | Incluído no pacote Tracker | Assinatura independente |
+| Faz parte do projeto de trackers | Sim | Não |
+| Controla posições e TCUs | Sim | Não é o foco |
+| Supervisiona a usina inteira | Não | Sim |
+| Visão multiusina | Não | Sim |
+| CMMS e ordens de serviço | Não | Sim |
+| Compatível com outras marcas | Escopo TECSCI | Sim |
+| Precisa de internet | Não — roda na rede local da NCU | Sim — é cloud |
+
+## Produtos e soluções
+
+- [Controle de tracker solar TECSCI](https://tecsci.com.br/pt/tracker): controle, proteção e otimização de trackers solares. TCU TCS-150 em campo, NCU NCS-500 como SCADA local, modo inteligente TrackBoost, rede LoRaWAN, FUOTA com rollback e proteção progressiva contra vento.
+- [Painel de automação elétrica](https://tecsci.com.br/pt/painel-automacao): automação industrial para comando remoto de disjuntores, telemetria e histórico de eventos. Engenharia com tecnologia WAGO e protocolo Modbus, com integração aberta a supervisórios.
+- [Software de monitoramento de usinas solares (SaaS)](https://tecsci.com.br/pt/monitoramento): plataforma cloud multiusina com performance, alarmes em tempo real, CMMS, câmeras e análise por IA generativa. Compatível com usinas sem trackers TECSCI.
+- [Política de privacidade](https://tecsci.com.br/pt/privacidade): como a TECSCI trata dados pessoais.
+
+## [Guias para operação e manutenção de usinas solares](https://tecsci.com.br/pt/blog)
+
+- [Tracker solar](https://tecsci.com.br/pt/blog/tracker-solar) — funcionamento do seguidor solar e de suas fileiras.
+- [Backtracking](https://tecsci.com.br/pt/blog/backtracking) — ajuste de ângulo para reduzir o sombreamento entre fileiras.
+- [TCU e NCU](https://tecsci.com.br/pt/blog/tcu-ncu) — funções dos controladores de campo e da unidade de rede.
+- [TrackBoost e inteligência artificial](https://tecsci.com.br/pt/blog/trackboost-inteligencia-artificial) — decisão de ângulo em condições de luz difusa.
+- [SCADA solar](https://tecsci.com.br/pt/blog/scada-solar) — supervisão e controle da operação.
+- [Automação elétrica](https://tecsci.com.br/pt/blog/automacao-eletrica) — painéis, telemetria e integração.
+
+- [Software de monitoramento solar](https://tecsci.com.br/pt/blog/monitoramento-usinas-solares) — comparação de plataformas, cobertura dos dados e integração com equipamentos existentes.
+- [Orçamento de painel de automação](https://tecsci.com.br/pt/blog/orcamento-painel-automacao) — escopo, integração ao SCADA e comissionamento.
+
+Outros idiomas disponíveis em [English](https://tecsci.com.br/en/blog) e [Español](https://tecsci.com.br/es/blog).
+
+## Especificações técnicas
+
+### Controle de trackers (Tracker TECSCI)
+
+- A NCU NCS-500 controla até 500 TCUs, com alcance de rádio de até 5.000 m e rede em estrela.
+- Rádio LoRaWAN na banda AU915 (915–928 MHz). Certificação ANATEL 10769-24-10145.
+- Alimentação 110/220 VAC com bateria interna para até 3 horas, anemômetro e piranômetro integrados.
+- A proteção progressiva contra vento reduz a faixa de movimento. Quando o vento atinge o limite configurado para a usina, a frota assume a posição de segurança definida no comissionamento.
+- 7 posições seguras programáveis: vento, bateria, neve, limpeza, usuário 1, usuário 2 e personalizada.
+- Autonomia de segurança: após 2 horas sem comunicação descendente (padrão configurável) a TCU assume sozinha a posição de segurança de vento.
+- Atualização de firmware over-the-air (FUOTA) por LoRaWAN multicast, com dual-bank para reverter em caso de falha.
+- O NCU Web é um SCADA local incluído no pacote Tracker e acessível por qualquer dispositivo na rede da NCU, sem depender de internet.
+- O aplicativo de campo permite comissionar a TCU e conferir seu estado.
+- O TrackBoost avalia a luz disponível para decidir quando ajustar o ângulo em dias nublados. O efeito sobre a geração precisa ser medido em cada usina.
+
+### Sistema de monitoramento (plataforma cloud)
+
+- Plataforma web multiusina contratada por assinatura e independente do Tracker: funciona em usinas com ou sem trackers TECSCI, de qualquer fornecedor.
+- Acesso pelo navegador, sem instalação, com dashboards personalizáveis por usuário e visão consolidada de todas as usinas do portfólio.
+- Coleta por datalogger Wago CC100 via protocolo Modbus, com leituras a cada poucos segundos.
+- Backup local de dados por até 7 dias no datalogger. O histórico é sincronizado automaticamente quando a conexão é restabelecida.
+- Supervisão e rearmes remotos de cabines de entrada, relés de proteção, eletrocentros, inversores, estações solarimétricas, trackers e câmeras.
+- Performance: geração real versus esperada, disponibilidade, perdas e tendências, para priorizar onde a operação perde energia.
+- Alarmes em tempo real por Telegram e e-mail, classificados por criticidade e com histórico completo de eventos.
+- CMMS integrado: mais de 100 checklists de manutenção pré-configurados, ordens corretivas abertas a partir de alarmes e execução em campo pelo aplicativo mobile.
+- Centro de operações: alarmes, câmeras e indicadores na mesma tela, pronto para video walls e equipes de O&M em regime 24/7.
+- Segurança patrimonial: integração de câmeras via API Hikvision, alarmes de intrusão com IA e detecção de focos de incêndio a partir de dados de satélite.
+- Suporte de IA generativa que analisa os dashboards e devolve insights em linguagem natural: anomalias, tendências e priorização de manutenção.
+- Exportação de relatórios em PDF, XLSX e CSV, além de arquivos compatíveis com PVSyst para análise de performance.
+
+### Painel de automação
+
+- Automação industrial para comando remoto de disjuntores e acompanhamento de variáveis elétricas.
+- Engenharia com tecnologia WAGO e protocolo Modbus, com integração aberta a supervisórios existentes.
+- Comando seguro, leitura do estado operacional e histórico de eventos.
+- Aplicação industrial em subestações e usinas solares.
+
+## Contato
+
+- E-mail: contato@tecsci.com.br
+- Telefone e WhatsApp: +55 19 98458-0600
+- Endereço: Rua Doutor Eládio Lopes, 151 — Brasil
+- LinkedIn: https://www.linkedin.com/company/tec-sci/
+- Instagram: https://www.instagram.com/tec.sci/
+
+## Idiomas
+
+- Português (idioma principal): https://tecsci.com.br/pt
+- English: https://tecsci.com.br/en
+- Español: https://tecsci.com.br/es

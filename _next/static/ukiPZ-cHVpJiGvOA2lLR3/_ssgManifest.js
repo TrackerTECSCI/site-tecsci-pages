@@ -1,1 +1,0 @@
-self.__SSG_MANIFEST=new Set(["\u002F[locale]","\u002F[locale]\u002Fmonitoramento","\u002F[locale]\u002Fpainel-automacao","\u002F[locale]\u002Fprivacidade","\u002F[locale]\u002Ftracker","\u002F[locale]\u002Ftracker\u002Fsandbox"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

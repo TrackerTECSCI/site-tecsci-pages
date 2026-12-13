@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[94832,["/site-tecsci-pages/_next/static/chunks/2ip1uqtug3iwg.js","/site-tecsci-pages/_next/static/chunks/2vo3e082nfdbf.js","/site-tecsci-pages/_next/static/chunks/0q5f4rm3vs04s.js","/site-tecsci-pages/_next/static/chunks/01691xujtck9b.js"],"TrackerSandbox"]
-3:I[97367,["/site-tecsci-pages/_next/static/chunks/05-c3ty_6dwfk.js","/site-tecsci-pages/_next/static/chunks/18sotvvmcs59d.js"],"OutletBoundary"]
+2:I[1339,["6754","static/chunks/6754-a5ebb6a60215303a.js","2707","static/chunks/2707-fdc81351f7034b08.js","1339","static/chunks/1339-2fdc53174c280a87.js","3666","static/chunks/app/%5Blocale%5D/tracker/sandbox/page-3d0a3786ed69d2b7.js"],"TrackerTwin"]
+3:I[887,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-:HL["/site-tecsci-pages/_next/static/chunks/39065kub_j_-w.css","style"]
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"locale":"pt"}],[["$","link","0",{"rel":"stylesheet","href":"/site-tecsci-pages/_next/static/chunks/39065kub_j_-w.css","precedence":"next"}],["$","script","script-0",{"src":"/site-tecsci-pages/_next/static/chunks/2ip1uqtug3iwg.js","async":true}],["$","script","script-1",{"src":"/site-tecsci-pages/_next/static/chunks/2vo3e082nfdbf.js","async":true}],["$","script","script-2",{"src":"/site-tecsci-pages/_next/static/chunks/0q5f4rm3vs04s.js","async":true}],["$","script","script-3",{"src":"/site-tecsci-pages/_next/static/chunks/01691xujtck9b.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ukiPZ-cHVpJiGvOA2lLR3"}
+:HL["/site-tecsci-pages/_next/static/css/c416a82014139236.css","style"]
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"locale":"pt","variant":"full"}],[["$","link","0",{"rel":"stylesheet","href":"/site-tecsci-pages/_next/static/css/c416a82014139236.css","precedence":"next"}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"s-HlVkPaKvAQ_xiXXyLku"}
 5:null
